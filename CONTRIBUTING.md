@@ -57,6 +57,7 @@ then push. the next person or agent starts from that report
 - in `dataset/`, documented in the README: `pytest scripts/tests/`
 - in `backend/`, documented in the README: `cargo test --workspace`
 - in `backend/`, rust: `cargo fmt --all`, `cargo test`
+- in `backend/`, lint (README.md:393 lists lint before push): `cargo clippy --workspace -- -D warnings`
 - in `backend/plays-like/`, rust: `cargo fmt --all`, `cargo test`
 - in `backend/scorecard/`, rust: `cargo fmt --all`, `cargo test`
 - in `infra-cdk/`, build: `npm run build`
