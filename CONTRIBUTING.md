@@ -54,8 +54,8 @@ then push. the next person or agent starts from that report
 
 ## commands for this repo
 
-- documented in the README: `pytest scripts/tests/`
-- documented in the README: `cargo test --workspace`
+- in `dataset/`, documented in the README: `pytest scripts/tests/`
+- in `backend/`, documented in the README: `cargo test --workspace`
 - in `backend/`, rust: `cargo fmt --all`, `cargo test`
 - in `backend/plays-like/`, rust: `cargo fmt --all`, `cargo test`
 - in `backend/scorecard/`, rust: `cargo fmt --all`, `cargo test`
