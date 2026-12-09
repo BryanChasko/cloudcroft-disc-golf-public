@@ -4,3 +4,4 @@ backend/target/
 *.log
 node_modules/
 web/dist/
+.scratch/
