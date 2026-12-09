@@ -56,6 +56,13 @@ then push. the next person or agent starts from that report
 
 - documented in the README: `pytest scripts/tests/`
 - documented in the README: `cargo test --workspace`
+- in `backend/`, rust: `cargo fmt --all`, `cargo test`
+- in `backend/plays-like/`, rust: `cargo fmt --all`, `cargo test`
+- in `backend/scorecard/`, rust: `cargo fmt --all`, `cargo test`
+- in `infra-cdk/`, build: `npm run build`
+- in `infra-cdk/`, documented in its README: `npx cdk synth --strict`
+- in `web/`, build: `npm run build`
+- python tests: `python3 -m pytest -q dataset/scripts/tests`
 - where this repo's README, AGENTS.md or other docs set a stricter rule (a human approval before merge, a release step, a protected file), that rule wins over this file
 
 ## when to stop and ask
